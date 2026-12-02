@@ -195,7 +195,7 @@ def analyze(word: str, suffixes: list[str], *, proper: bool = False) -> Inflecti
             if stem != current:
                 rules.append(f"Final '{current[-1]}' softens to '{stem[-1]}' before a vowel.")
 
-        before = word + display_suffixes if proper else current
+        before = (word + "'" + display_suffixes if display_suffixes else word) if proper else current
         current = stem + added
         display_suffixes += added
         after = (word + "'" + display_suffixes) if proper else current
