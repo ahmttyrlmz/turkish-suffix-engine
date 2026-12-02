@@ -131,3 +131,8 @@ def test_cli(capsys):
 def test_cli_error(capsys):
     assert main(["ev", "superlative"]) == 1
     assert "Unknown suffix" in capsys.readouterr().err
+
+
+def test_proper_noun_steps_preserve_apostrophe():
+    result = analyze("Ankara", ["poss_3sg", "locative"], proper=True)
+    assert result.steps[1].before == result.steps[0].after
