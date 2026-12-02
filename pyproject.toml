@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "turkish-suffix-engine"
+version = "0.1.0"
+description = "Inflect Turkish words using vowel harmony, consonant mutation and buffer consonants."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "Ahmet Yorulmaz" }]
+keywords = ["turkish", "nlp", "morphology", "linguistics", "language-learning"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Natural Language :: Turkish",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+turkish-suffix = "turkish_suffix.__main__:main"
+
+[project.urls]
+Repository = "https://github.com/ahmttyrlmz/turkish-suffix-engine"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "src"]
+addopts = "--doctest-modules"
+
+[tool.ruff]
+line-length = 110
