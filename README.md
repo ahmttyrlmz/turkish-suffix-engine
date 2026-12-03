@@ -3,6 +3,8 @@
 [![CI](https://github.com/ahmttyrlmz/turkish-suffix-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/ahmttyrlmz/turkish-suffix-engine/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
+**[Live playground](https://ahmttyrlmz.github.io/labs/morphology/)** · Choose the plural suffix and compare `kitap → kitaplar` with `saat → saatler`.
+
 A Python library that inflects Turkish words by applying the actual rules of the language, and explains every step it takes.
 
 Turkish is an agglutinative language: meaning is built by attaching suffixes to a root, and each suffix changes its sound depending on the word it is attached to. The same plural suffix appears as `-lar` in *kitaplar* (books) and `-ler` in *evler* (houses). This project implements those rules explicitly, so it can be used both as a tool and as a reference for people learning Turkish.
